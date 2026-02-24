@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Realtime Frame",
+  "type": "object",
+  "required": ["type"],
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": ["auth", "ping", "pong", "echo"]
+    },
+    "payload": {
+      "type": ["string", "object", "null"]
+    }
+  },
+  "additionalProperties": false
+}

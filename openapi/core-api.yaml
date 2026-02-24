@@ -1,0 +1,24 @@
+---
+openapi: 3.0.3
+info:
+  title: Alt Core API
+  version: 0.1.0
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /version:
+    get:
+      summary: Service version
+      responses:
+        '200':
+          description: Git SHA
+  /media/presign:
+    post:
+      summary: Presign upload URL (stub)
+      responses:
+        '200':
+          description: Presigned URL response
